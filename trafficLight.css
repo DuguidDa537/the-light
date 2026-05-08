@@ -1,0 +1,53 @@
+main {
+  display: grid;
+  grid-template-areas:
+    "top-header"
+    "light-section";
+  row-gap: 20px; /* Add a gap between the rows */
+  justify-items: center;
+}
+
+header {
+  grid-area: top-header;
+}
+
+section {
+  grid-area: light-section;
+}
+
+/* Define a CSS class named housing */
+.housing {
+  display: grid;
+  grid-template-rows: repeat(3, 80px); /* Rows have height of 80px */
+  row-gap: 15px;
+  background-color: #333; /* Your choice */
+  padding: 20px;
+  border-radius: 40px;
+}
+
+/* Define another CSS class named light */
+.light {
+  width: 80px; /* Set width to 80px */
+  height: 80px; /* Set height to 80px */
+  background-color: #4a412a; /* Your choice */
+  border-radius: 50%; /* Set border-radius to 50% */
+  transition: 0.3s; /* Set transition to: 0.3s */
+}
+
+/* Define special CSS class named 'on' */
+/* Controls what lights look like when they are lit up */
+
+#red-light.on {
+  background-color: #a33f01;
+  box-shadow: 0 0 20px #ff6200;
+}
+
+#yellow-light.on {
+  background-color: #d49203;
+  box-shadow: 0 0 20px #ffae00;
+}
+
+#green-light.on {
+  background-color: #6d6a1d;
+  box-shadow: 0 0 20px #fff700;
+}
